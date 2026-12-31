@@ -3,7 +3,7 @@ services:
     name: littlesproutsfamily-support
     runtime: static
     branch: main
-    buildCommand: true
+    buildCommand: "true"
     staticPublishPath: ./
     autoDeployTrigger: commit
     domains:
