@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: littlesproutsfamily-support
+    runtime: static
+    branch: main
+    buildCommand: true
+    staticPublishPath: ./
+    autoDeployTrigger: commit
+    domains:
+      - littlesproutsfamily.com
